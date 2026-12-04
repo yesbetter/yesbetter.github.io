@@ -2,4 +2,4 @@ html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abb
 
 @media screen and (max-width:540px){.page-header nav{padding-right:30px}.page-header .nav-item{margin:17px 12px}.page-header .mode-switch{right:4px;top:calc(50% + 3px)}}
 
-.categories-page .category-list{padding:10px 0;max-width:440px;margin:0 auto}.categories-page .category-item{display:flex;align-items:center;justify-content:center;padding:22px 4px;border-bottom:1px solid var(--border-color);font-size:1.375rem}.categories-page .category-item a{font-weight:600}.categories-page .category-item .count{margin-left:10px;color:var(--text-second-color);font-size:1.0625rem}
+.categories-page .category-list{padding:10px 0 0}.categories-page .category-item{display:flex;align-items:center;margin-bottom:20px;font-size:1.375rem}.categories-page .category-item a{font-weight:600}.categories-page .category-item .count{margin-left:10px;color:var(--text-second-color);font-size:1rem}
