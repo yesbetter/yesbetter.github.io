@@ -2,4 +2,4 @@ html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abb
 
 @media screen and (max-width:540px){.page-header nav{padding-right:30px}.page-header .nav-item{margin:17px 12px}.page-header .mode-switch{right:4px;top:calc(50% + 3px)}}
 
-.categories-page .category-list{padding:10px 0 0 10px}.categories-page .category-item{display:flex;align-items:center;margin-bottom:20px;font-size:1.125rem}.categories-page .category-item a{font-weight:600}.categories-page .category-item .count{margin-left:10px;color:var(--text-second-color);font-size:.9375rem}
+.categories-page .count{color:var(--text-second-color);font-size:1rem}
