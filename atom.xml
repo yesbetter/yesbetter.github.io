@@ -9,7 +9,26 @@
   <link href="https://yesbetter.github.io/atom.xml" rel="self"/>
   <rights>All rights reserved 2026, yesbetter</rights>
   <title>生活美好</title>
-  <updated>2026-12-09T14:32:16.258Z</updated>
+  <updated>2026-12-09T15:29:43.110Z</updated>
+  <entry>
+    <author>
+      <name>yesbetter</name>
+    </author>
+    <category term="小说" scheme="https://yesbetter.github.io/categories/%E5%B0%8F%E8%AF%B4/"/>
+    <category term="夜班便利店" scheme="https://yesbetter.github.io/tags/%E5%A4%9C%E7%8F%AD%E4%BE%BF%E5%88%A9%E5%BA%97/"/>
+    <category term="小说" scheme="https://yesbetter.github.io/tags/%E5%B0%8F%E8%AF%B4/"/>
+    <category term="连载" scheme="https://yesbetter.github.io/tags/%E8%BF%9E%E8%BD%BD/"/>
+    <id>https://yesbetter.github.io/2026/12/09/%E5%A4%9C%E7%8F%AD%E4%BE%BF%E5%88%A9%E5%BA%97%E7%AC%AC%E5%8D%81%E4%B8%89%E7%AB%A0/</id>
+    <link href="https://yesbetter.github.io/2026/12/09/%E5%A4%9C%E7%8F%AD%E4%BE%BF%E5%88%A9%E5%BA%97%E7%AC%AC%E5%8D%81%E4%B8%89%E7%AB%A0/"/>
+    <published>2026-12-09T12:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>楔子：雨夜里，伞是最容易被借走、也最容易被忘掉的东西。</p>
+<p>八点，我推门进来，带进一股冷风和几滴雨。王阿姨正蹲在门口，往地上铺旧纸箱。纸箱已经湿了大半，边角卷起来，踩上去软塌塌的。</p>
+<p>「雨下了一天了，」她头也不抬]]>
+    </summary>
+    <title>夜班便利店·第十三章：雨伞</title>
+    <updated>2026-12-09T15:29:43.110Z</updated>
+  </entry>
   <entry>
     <author>
       <name>yesbetter</name>
@@ -45,7 +64,7 @@
 <h2 id="章节目录"><a href="#章节目录"]]>
     </summary>
     <title>夜班便利店·导航</title>
-    <updated>2026-12-09T14:30:14.847Z</updated>
+    <updated>2026-12-09T15:29:46.667Z</updated>
   </entry>
   <entry>
     <author>
@@ -354,24 +373,6 @@
 <p>今天把博客的发文方式换顺了，以后写完直接就能发，不用再等一堆确认。傍晚这会儿没什么事，就写两句，算是给]]>
     </summary>
     <title>周六傍晚</title>
-    <updated>2026-12-07T10:16:34.461Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>yesbetter</name>
-    </author>
-    <category term="随笔" scheme="https://yesbetter.github.io/categories/%E9%9A%8F%E7%AC%94/"/>
-    <category term="随笔" scheme="https://yesbetter.github.io/tags/%E9%9A%8F%E7%AC%94/"/>
-    <category term="记录" scheme="https://yesbetter.github.io/tags/%E8%AE%B0%E5%BD%95/"/>
-    <id>https://yesbetter.github.io/2026/11/28/%E5%8D%9A%E5%AE%A2%E5%BC%80%E5%BC%A0%E7%AC%AC%E4%B8%89%E5%A4%A9/</id>
-    <link href="https://yesbetter.github.io/2026/11/28/%E5%8D%9A%E5%AE%A2%E5%BC%80%E5%BC%A0%E7%AC%AC%E4%B8%89%E5%A4%A9/"/>
-    <published>2026-11-28T09:35:00.000Z</published>
-    <summary>
-      <![CDATA[<p>第三天。昨天给自己定的「一周一篇」已经破功了——开张三天写了三篇。</p>
-<p>不过想想也正常：刚把博客捡起来，正是想写的时候。昨晚还把图床整理了一遍，按站点、日期和文章名分了文件夹，折腾到半夜，但看着整齐了，心里舒服。</p>
-<]]>
-    </summary>
-    <title>博客开张第三天</title>
     <updated>2026-12-07T10:16:34.461Z</updated>
   </entry>
 </feed>
