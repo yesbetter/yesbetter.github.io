@@ -9,7 +9,25 @@
   <link href="https://yesbetter.github.io/atom.xml" rel="self"/>
   <rights>All rights reserved 2026, yesbetter</rights>
   <title>生活美好</title>
-  <updated>2026-12-12T05:57:11.506Z</updated>
+  <updated>2026-12-15T10:49:00.648Z</updated>
+  <entry>
+    <author>
+      <name>yesbetter</name>
+    </author>
+    <category term="小说" scheme="https://yesbetter.github.io/categories/%E5%B0%8F%E8%AF%B4/"/>
+    <category term="夜班便利店" scheme="https://yesbetter.github.io/tags/%E5%A4%9C%E7%8F%AD%E4%BE%BF%E5%88%A9%E5%BA%97/"/>
+    <category term="小说" scheme="https://yesbetter.github.io/tags/%E5%B0%8F%E8%AF%B4/"/>
+    <category term="连载" scheme="https://yesbetter.github.io/tags/%E8%BF%9E%E8%BD%BD/"/>
+    <id>https://yesbetter.github.io/2026/12/15/%E5%A4%9C%E7%8F%AD%E4%BE%BF%E5%88%A9%E5%BA%97%E7%AC%AC%E5%8D%81%E4%BA%94%E7%AB%A0/</id>
+    <link href="https://yesbetter.github.io/2026/12/15/%E5%A4%9C%E7%8F%AD%E4%BE%BF%E5%88%A9%E5%BA%97%E7%AC%AC%E5%8D%81%E4%BA%94%E7%AB%A0/"/>
+    <published>2026-12-15T12:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>楔子：等单的人，都带着一张自己的凳子。</p>
+<p>凌晨一点多，店里没人。我把关东煮的汤添了水，站在柜台后面活动腰。玻璃门被推开，进来个穿反光马甲的男人，四十来岁，头盔夹在胳膊底下，另一只手拎着个折叠小板凳，凳面是迷彩布的，边角磨得]]>
+    </summary>
+    <title>夜班便利店·第十五章：折叠板凳</title>
+    <updated>2026-12-15T10:49:00.648Z</updated>
+  </entry>
   <entry>
     <author>
       <name>yesbetter</name>
@@ -101,7 +119,7 @@
 <h2 id="章节目录"><a href="#章节目录"]]>
     </summary>
     <title>夜班便利店·导航</title>
-    <updated>2026-12-12T05:57:14.881Z</updated>
+    <updated>2026-12-15T10:49:00.649Z</updated>
   </entry>
   <entry>
     <author>
@@ -357,23 +375,5 @@
     </summary>
     <title>十二月的第一天，鱼塘边的水已经凉了</title>
     <updated>2026-12-07T10:16:34.470Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>yesbetter</name>
-    </author>
-    <category term="随笔" scheme="https://yesbetter.github.io/categories/%E9%9A%8F%E7%AC%94/"/>
-    <category term="随笔" scheme="https://yesbetter.github.io/tags/%E9%9A%8F%E7%AC%94/"/>
-    <category term="记录" scheme="https://yesbetter.github.io/tags/%E8%AE%B0%E5%BD%95/"/>
-    <id>https://yesbetter.github.io/2026/11/29/%E5%9C%A8%E5%85%AC%E5%9B%AD%E8%B5%B0%E4%BA%86%E4%B8%A4%E4%B8%87%E5%A4%9A%E6%AD%A5/</id>
-    <link href="https://yesbetter.github.io/2026/11/29/%E5%9C%A8%E5%85%AC%E5%9B%AD%E8%B5%B0%E4%BA%86%E4%B8%A4%E4%B8%87%E5%A4%9A%E6%AD%A5/"/>
-    <published>2026-11-29T15:00:00.000Z</published>
-    <summary>
-      <![CDATA[<p>今天下午没什么事，去公园转了一圈。</p>
-<p>本来只想随便走走，结果越走越远，绕着公园走了一下午。回来一看，两万多步。</p>
-<p>平时总坐着，难得走这么多。腿有点酸，但脑子倒是清醒了不少。有些事坐着想不明白，走着走着就想通了。]]>
-    </summary>
-    <title>在公园走了两万多步</title>
-    <updated>2026-12-07T10:16:34.469Z</updated>
   </entry>
 </feed>
